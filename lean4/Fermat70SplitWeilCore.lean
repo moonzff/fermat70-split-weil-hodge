@@ -93,7 +93,7 @@ def galoisScaleAlpha70 (t : Nat) : List Nat :=
 
 theorem alpha70_galois_orbit_has_trivial_stabilizer_and_dim_24 :
     (units70.filter (fun t => galoisScaleAlpha70 t == alpha70) = [1]) ∧
-    (units70.length = 24) := rfl
+    (units70.length = 24) := ⟨rfl, rfl⟩
 
 theorem shioda_four_curve_join_recovers_alpha70_and_dims_sum_to_48 :
     ((7 + 63) % 70 = 0) ∧
@@ -101,7 +101,7 @@ theorem shioda_four_curve_join_recovers_alpha70_and_dims_sum_to_48 :
     ((35 + 35) % 70 = 0) ∧
     (sortNatList [1, 62, 42, 24, 61, 20] = alpha70) ∧
     (12 + 2 + 12 + 3 = 29) ∧
-    (12 + 2 * 6 + 12 + 3 * 4 = 48) := rfl
+    (12 + 2 * 6 + 12 + 3 * 4 = 48) := ⟨rfl, ⟨rfl, ⟨rfl, ⟨rfl, ⟨rfl, rfl⟩⟩⟩⟩⟩
 
 -- ============================================================================
 -- 3. U(1)_K Bogomolov Charge Guard, beta_17 Separator & 3+1=4 Massey Threshold
@@ -135,8 +135,9 @@ structure Bidirectional2SecantSpinorWitness (realFieldDeg : Nat) where
 
 theorem no_bidirectional_2secant_pure_spinor_when_degF_ge_2
     (rF : Nat) (hF : 2 ≤ rF) (w : Bidirectional2SecantSpinorWitness rF) : False := by
-  have hsum : w.pPos + w.qNeg = 2 := by rw [w.backward_ext1, w.forward_ext1]
-  have hle : 2 * rF ≤ 2 := by rw [← hsum]; exact w.chevalley_galois_floor
+  have h1 := w.forward_ext1
+  have h2 := w.backward_ext1
+  have h3 := w.chevalley_galois_floor
   omega
 
 structure PostnikovMasseyD3Witness (rankK : Nat) where
@@ -158,7 +159,7 @@ def m70Beta17Rank4MasseyWitness : PostnikovMasseyD3Witness 4 := {
 }
 
 theorem fourier_mukai_ch2_dual_support_is_complex_surface
-    (N m : Nat) (hN : 2 ≤ N) (hDeg : (2 * N - 2 * m) + 4 = 2 * N) (hm : m ≤ N) : m = 2 := by
+    (N m : Nat) (_hN : 2 ≤ N) (hDeg : (2 * N - 2 * m) + 4 = 2 * N) (hm : m ≤ N) : m = 2 := by
   omega
 
 -- ============================================================================
