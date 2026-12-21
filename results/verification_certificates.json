@@ -1,50 +1,50 @@
 {
   "repository": "moonzff/fermat70-split-weil-hodge",
   "author": "Moonz Li (ORCID: 0009-0000-6174-6349)",
-  "total_elapsed_seconds": 0.175,
+  "total_elapsed_seconds": 0.1922,
   "suites_passed": 8,
   "lean4_module": "lean4/Fermat70SplitWeilCore.lean",
   "lean4_zero_sorry_verified": true,
   "suite_logs": [
     {
       "suite": "tcml_round_01_rosati_split_weil_and_codim2_ch2_bridge.py",
-      "elapsed_ms": 20.47,
-      "summary": "[PASS | TCML Round 01 in 0.0003s] J1, J2 primitive CM verified; Split-Weil Rosati norm +1 & codim-2 ch_2 locked!"
+      "elapsed_ms": 25.2,
+      "summary": "[PASS | TCML Round 01 in 0.0004s] J1, J2 primitive CM verified; Split-Weil Rosati norm +1 & codim-2 ch_2 locked!"
     },
     {
       "suite": "tcml_round_02_hilbert_blumenthal_boundary_and_semiregularity_kernel.py",
-      "elapsed_ms": 22.58,
-      "summary": "[PASS | TCML Round 02 in 0.0007s] Boundary HW(A_0,K) subset Sym^2 NS(A_0)_Q verified; 8/8 line bundles break under 48D PEL KS, while kappa _| HW == 0 in H^(1,3)!"
+      "elapsed_ms": 25.03,
+      "summary": "[PASS | TCML Round 02 in 0.0008s] Boundary HW(A_0,K) subset Sym^2 NS(A_0)_Q verified; 8/8 line bundles break under 48D PEL KS, while kappa _| HW == 0 in H^(1,3)!"
     },
     {
       "suite": "tcml_round_03_bogomolov_u1_trap_and_mumford_index1_separator.py",
-      "elapsed_ms": 19.89,
-      "summary": "[PASS | TCML Round 03 in 3e-05s] Caught U(1)_K Bogomolov & q=12 K_0 sign traps; verified linear separator beta_17 = 25(z+z^-1)+49 isolates t=17 (-0.7987 vs >=+0.8019) -> Mumford index q = 1!"
+      "elapsed_ms": 21.81,
+      "summary": "[PASS | TCML Round 03 in 4e-05s] Caught U(1)_K Bogomolov & q=12 K_0 sign traps; verified linear separator beta_17 = 25(z+z^-1)+49 isolates t=17 (-0.7987 vs >=+0.8019) -> Mumford index q = 1!"
     },
     {
       "suite": "tcml_round_04_dual_index_asymmetry_and_spinor_distance_floor.py",
-      "elapsed_ms": 19.15,
+      "elapsed_ms": 21.95,
       "summary": "[PASS | TCML Round 04 in 0.0s] Caught Simple!=Unobstructed trap (276D H^2(O) survives) & proved Galois-Chevalley Spinor Floor p+q >= 2[F:Q] (2 at F=Q vs 24 at m=70 -> requires >=3-secant)!"
     },
     {
       "suite": "tcml_round_06_weyl_postnikov_3plus1_threshold_and_fm_surface_dual.py",
-      "elapsed_ms": 21.79,
-      "summary": "[PASS | TCML Round 06 in 0.00012s] Proved Weyl-Postnikov 3+1=4 Massey d_3 threshold (k=2,3 both 0; beta_17 rank-4 climbs q=1->2->3 with HW det sum=16), caught 11-place Kempf-Galois GL_1 limit, & locked Fourier-Mukai ch_2 dual support at complex surface dim m = 2!"
+      "elapsed_ms": 23.66,
+      "summary": "[PASS | TCML Round 06 in 0.00013s] Proved Weyl-Postnikov 3+1=4 Massey d_3 threshold (k=2,3 both 0; beta_17 rank-4 climbs q=1->2->3 with HW det sum=16), caught 11-place Kempf-Galois GL_1 limit, & locked Fourier-Mukai ch_2 dual support at complex surface dim m = 2!"
     },
     {
       "suite": "tcml_round_09_pontryagin_surface_cauchy_binet_and_shimura24_collapse.py",
-      "elapsed_ms": 24.03,
-      "summary": "[PASS | TCML Round 09 in 0.00053s] Verified 2-term Cauchy-Binet Pontryagin surface formulas, 16 C_1 K-graphs -> full 192D NS(A_0)_Q, 0/4 divisor breakage on 24D Q-Shimura M_split(K,2)^2, & exact 1128 -> 72 -> 24 Atiyah H^2(O) cross-factor line collapse!"
+      "elapsed_ms": 24.42,
+      "summary": "[PASS | TCML Round 09 in 0.00061s] Verified 2-term Cauchy-Binet Pontryagin surface formulas, 16 C_1 K-graphs -> full 192D NS(A_0)_Q, 0/4 divisor breakage on 24D Q-Shimura M_split(K,2)^2, & exact 1128 -> 72 -> 24 Atiyah H^2(O) cross-factor line collapse!"
     },
     {
       "suite": "tcml_round_13_klein_quadric_plucker_duality_and_witt_hyperplane_law.py",
-      "elapsed_ms": 23.51,
-      "summary": "[PASS | TCML Round 13 in 0.00073s] Proved Klein-Quadric (1,4,1) Plucker duality (-Sigma1^Sigma2 == +PiA^PiB == Omega^+), Witt-2 < Hyperplane-3 universal first-order unobstructed factorization across all 48D PEL rays, & empty triple-band Plucker intersection at A_total (Pic_K = 0)!"
+      "elapsed_ms": 25.17,
+      "summary": "[PASS | TCML Round 13 in 0.00076s] Proved Klein-Quadric (1,4,1) Plucker duality (-Sigma1^Sigma2 == +PiA^PiB == Omega^+), Witt-2 < Hyperplane-3 universal first-order unobstructed factorization across all 48D PEL rays, & empty triple-band Plucker intersection at A_total (Pic_K = 0)!"
     },
     {
       "suite": "tcml_round_17_paper_d1_serre_correspondence_rank24_and_bib.py",
-      "elapsed_ms": 22.61,
-      "summary": "[PASS | TCML Round 17 in 0.00089s] Caught naive projector rank collapse (24 -> 1), verified Serre normal-basis correspondence Gamma_Shioda o iota_Serre^* has FULL RANK 24/24, & audited 11 primary-source BibTeX entries for Paper D1!"
+      "elapsed_ms": 24.15,
+      "summary": "[PASS | TCML Round 17 in 0.0008s] Caught naive projector rank collapse (24 -> 1), verified Serre normal-basis correspondence Gamma_Shioda o iota_Serre^* has FULL RANK 24/24, & audited 11 primary-source BibTeX entries for Paper D1!"
     }
   ]
 }

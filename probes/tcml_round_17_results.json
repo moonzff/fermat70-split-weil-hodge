@@ -1,6 +1,6 @@
 {
   "tcml_round": 17,
-  "elapsed_seconds": 0.00089,
+  "elapsed_seconds": 0.0008,
   "alpha70_distinct_galois_conjugates": 24,
   "naive_galois_projector_rank_quus_trap": 1,
   "serre_normal_basis_correspondence_rank": 24,

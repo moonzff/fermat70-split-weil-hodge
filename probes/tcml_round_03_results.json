@@ -1,6 +1,6 @@
 {
   "tcml_round": 3,
-  "elapsed_seconds": 3e-05,
+  "elapsed_seconds": 4e-05,
   "u1_charge_bogomolov_trap": {
     "pel_invariant_c1_sq_charge": 0,
     "weil_plus_minus_charges": [
