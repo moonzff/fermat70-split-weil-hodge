@@ -1,0 +1,44 @@
+{
+  "tcml_round": 13,
+  "elapsed_seconds": 0.00073,
+  "klein_quadric_hodge_numbers_of_wedge2_V_plus": [
+    1,
+    4,
+    1
+  ],
+  "complementary_cross_factor_poincare_orthogonality_verified": true,
+  "witt2_vs_hyperplane3_first_order_audits": [
+    {
+      "ks_regime": "generic_invertible_det_nonzero",
+      "ker_hyperplane_dim": 3,
+      "restricted_cup_pairing_rank": 3,
+      "surjects_onto_Omega_plus": true
+    },
+    {
+      "ks_regime": "rank1_singular_det_zero",
+      "ker_hyperplane_dim": 3,
+      "restricted_cup_pairing_rank": 2,
+      "surjects_onto_Omega_plus": true
+    },
+    {
+      "ks_regime": "pure_diagonal",
+      "ker_hyperplane_dim": 3,
+      "restricted_cup_pairing_rank": 3,
+      "surjects_onto_Omega_plus": true
+    },
+    {
+      "ks_regime": "pure_off_diagonal",
+      "ker_hyperplane_dim": 3,
+      "restricted_cup_pairing_rank": 3,
+      "surjects_onto_Omega_plus": true
+    },
+    {
+      "ks_regime": "single_entry_m12_only",
+      "ker_hyperplane_dim": 3,
+      "restricted_cup_pairing_rank": 2,
+      "surjects_onto_Omega_plus": true
+    }
+  ],
+  "Atotal_triple_band_plucker_intersection": [],
+  "Atotal_generic_K_picard_number_on_Klein_VHS": 0
+}

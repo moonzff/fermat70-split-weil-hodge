@@ -1,0 +1,45 @@
+{
+  "tcml_round": 1,
+  "elapsed_seconds": 0.0003,
+  "cm_stabilizers_in_Gal": {
+    "J1": [
+      1
+    ],
+    "E1": [
+      1,
+      11,
+      31,
+      41,
+      51,
+      61
+    ],
+    "J2": [
+      1
+    ],
+    "F1": [
+      1,
+      29,
+      43,
+      57
+    ]
+  },
+  "J1_and_J2_simple_over_Q_zeta_35": true,
+  "det_Phi_K_real_place_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "det_Phi_K_totally_positive_in_F": true,
+  "factorwise_rosati_split_weil_norm_achieved": true,
+  "weil_cohomology_degree_d": 4,
+  "chern_character_target_codimension": 2
+}

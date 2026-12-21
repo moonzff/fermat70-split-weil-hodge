@@ -1,0 +1,21 @@
+{
+  "tcml_round": 17,
+  "elapsed_seconds": 0.00089,
+  "alpha70_distinct_galois_conjugates": 24,
+  "naive_galois_projector_rank_quus_trap": 1,
+  "serre_normal_basis_correspondence_rank": 24,
+  "q_rational_hodge_isomorphism_verified": true,
+  "paper_D1_verified_bibtex_entries": [
+    "Shioda1979",
+    "Ran1980",
+    "Mukai1981",
+    "Aoki1987",
+    "Schoen1988",
+    "BuchweitzFlenner2003",
+    "Markman2025Weil2n",
+    "Markman2025CM",
+    "Jumagulov2026Odd199",
+    "Rinaldi2026Deg100",
+    "Li2026DelsarteDOI"
+  ]
+}

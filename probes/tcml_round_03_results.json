@@ -1,0 +1,41 @@
+{
+  "tcml_round": 3,
+  "elapsed_seconds": 3e-05,
+  "u1_charge_bogomolov_trap": {
+    "pel_invariant_c1_sq_charge": 0,
+    "weil_plus_minus_charges": [
+      4,
+      -4
+    ],
+    "single_semihomogeneous_bundle_blind": true
+  },
+  "even_real_degree_mumford_trap": {
+    "uniform_divisor_mumford_index_q": 12,
+    "uniform_k0_cone_sign": -1,
+    "lone_place_twisted_mumford_index_q": 1,
+    "lone_place_k0_cone_sign": 1
+  },
+  "linear_algebraic_integer_separator_beta17": {
+    "formula_in_O_F": "beta_17 = 25*(zeta_35 + zeta_35^-1) + 49",
+    "negative_places_in_realPlacesF": [
+      17
+    ],
+    "min_positive_value_at_t51": 0.801857,
+    "lone_negative_value_at_t17": -0.798715,
+    "all_12_evaluations": {
+      "1": 98.196479,
+      "3": 91.92244,
+      "11": 29.348748,
+      "13": 14.446868,
+      "17": -0.798715,
+      "23": 21.455151,
+      "31": 86.653573,
+      "33": 95.811744,
+      "41": 72.693433,
+      "43": 55.711663,
+      "51": 0.801857,
+      "61": 46.756758
+    }
+  },
+  "restored_mumford_index_q_on_J1_x_J1v": 1
+}

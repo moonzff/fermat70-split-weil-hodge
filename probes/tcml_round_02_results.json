@@ -1,0 +1,10 @@
+{
+  "tcml_round": 2,
+  "elapsed_seconds": 0.0007,
+  "pel_moduli_complex_dimension": 48,
+  "hilbert_blumenthal_boundary_A0": "J_1^2 x (J_1^v)^2 (dim_C = 48, 8 structured divisors per real place)",
+  "all_24_weil_classes_in_Sym2_NS_at_boundary_A0": true,
+  "broken_boundary_divisors_under_generic_PEL_deformation": "8 / 8",
+  "weil_classes_H13_kodaira_spencer_variation_norm": 0.0,
+  "buchweitz_flenner_reduction": "At A_0, HW(A_0, K) subset Sym^2 NS(A_0)_Q (100% algebraic via line-bundle ch_2). Along all 48 PEL directions of M_split(K, 4), individual line bundles break (H^{0,2} != 0), while kappa _| HW(A_0, K) == 0 in H^{1,3}(A_0) identically, reducing alpha_70 strictly to constructing a 1-semiregular F-equivariant bundle E_0 on A_0 with invariant c_1 and ch_2 = HW."
+}

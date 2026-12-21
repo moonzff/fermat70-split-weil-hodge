@@ -1,0 +1,15 @@
+{
+  "tcml_round": 9,
+  "elapsed_seconds": 0.00053,
+  "fermat_C1_K_graph_embeddings_tested": 16,
+  "herm4_real_rank_per_place": 16,
+  "global_NS_A0_Q_rank_generated_by_C1_graphs": 192,
+  "cauchy_binet_2term_pontryagin_surface_identities_verified": true,
+  "shimura_24D_locus_M_split_K2_sq_broken_divisors": "0 / 4",
+  "atiyah_H2_O_complex_dimension_collapse_chain": [
+    1128,
+    72,
+    24
+  ],
+  "intra_factor_Y1_Y2_H02_obstruction_norm": 0.0
+}

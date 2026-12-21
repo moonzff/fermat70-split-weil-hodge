@@ -1,0 +1,61 @@
+{
+  "tcml_round": 4,
+  "elapsed_seconds": 0.0,
+  "markman_F_eq_Q_2D_support_audit": {
+    "ambient_complex_dim": 2,
+    "signature_p_q": [
+      1,
+      1
+    ],
+    "ext1_forward_exists": true,
+    "ext1_backward_exists": true,
+    "bundle_is_strictly_simple": true,
+    "h2_O_diagonal_space_dim": 1,
+    "bidirectional_cup_kills_diagonal_Ext2": true
+  },
+  "m70_F_deg12_24D_support_audit": {
+    "ambient_complex_dim": 24,
+    "signature_p_q": [
+      23,
+      1
+    ],
+    "ext1_forward_exists": true,
+    "ext1_backward_exists": false,
+    "bundle_is_strictly_simple": true,
+    "h2_O_diagonal_space_dim": 276,
+    "bidirectional_cup_kills_diagonal_Ext2": false
+  },
+  "galois_chevalley_spinor_distance_floor_table": [
+    {
+      "real_field_degree_r_F": 1,
+      "min_pure_spinor_codim_p_plus_q": 2,
+      "allows_symmetric_index_1_1": true,
+      "min_secant_rank_to_escape_mumford_concentration": 2
+    },
+    {
+      "real_field_degree_r_F": 2,
+      "min_pure_spinor_codim_p_plus_q": 4,
+      "allows_symmetric_index_1_1": false,
+      "min_secant_rank_to_escape_mumford_concentration": 3
+    },
+    {
+      "real_field_degree_r_F": 3,
+      "min_pure_spinor_codim_p_plus_q": 6,
+      "allows_symmetric_index_1_1": false,
+      "min_secant_rank_to_escape_mumford_concentration": 3
+    },
+    {
+      "real_field_degree_r_F": 6,
+      "min_pure_spinor_codim_p_plus_q": 12,
+      "allows_symmetric_index_1_1": false,
+      "min_secant_rank_to_escape_mumford_concentration": 3
+    },
+    {
+      "real_field_degree_r_F": 12,
+      "min_pure_spinor_codim_p_plus_q": 24,
+      "allows_symmetric_index_1_1": false,
+      "min_secant_rank_to_escape_mumford_concentration": 3
+    }
+  ],
+  "conceptual_diagnosis": "Caught the 'Simple => Unobstructed' K3 fallacy: on 24D Y_0, E_0 is strictly simple (End = C), yet H^1(M^-1) = 0 leaves all 276 dims of diagonal H^2(O) unkilled in Ext^2_0(E_0, E_0). Proved the Galois-Chevalley Spinor Distance Floor p + q >= 2[F:Q], explaining why 2-secant pure spinors close F = Q (2*1 = 2 => (1,1)) while [F:Q] = 12 (m=70) requires >= 3-secant / non-pure bundles."
+}

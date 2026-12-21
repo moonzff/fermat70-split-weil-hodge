@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, Lean 4 formalization, or manuscript, please cite it as below."
+authors:
+  - family-names: "Li"
+    given-names: "Moonz"
+    affiliation: "Department of Mathematics, Independent Researcher, China"
+    orcid: "https://orcid.org/0009-0000-6174-6349"
+title: "Split-Weil Four-Curve Reduction, Mod-2 Stickelberger Torsion, and Klein-Plucker First-Order Unobstructedness for the Open Degree-70 Fermat Fourfold Hodge Orbit"
+version: 1.0.0
+date-released: 2026-12-21
+url: "https://github.com/moonzff/fermat70-split-weil-hodge"
+license: MIT

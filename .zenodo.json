@@ -1,0 +1,30 @@
+{
+  "title": "Split-Weil Four-Curve Reduction, Mod-2 Stickelberger Torsion, and Klein-Plucker First-Order Unobstructedness for the Open Degree-70 Fermat Fourfold Hodge Orbit",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Li, Moonz",
+      "affiliation": "Department of Mathematics, Independent Researcher, China",
+      "orcid": "0009-0000-6174-6349"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Fermat fourfolds",
+    "rational Hodge conjecture",
+    "abelian varieties of Weil type",
+    "complex multiplication",
+    "secant sheaves",
+    "semiregularity",
+    "Klein quadric"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25321789",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "description": "<p>Manuscript, zero-dependency Python 3.9+ deterministic verification suite (<code>verify_all.py</code>), and zero-<code>sorry</code> Lean 4 kernel module (<code>lean4/Fermat70SplitWeilCore.lean</code>) establishing an explicit algebro-geometric and deformation-theoretic bridge between Rinaldi's (2026) open rank-24 degree-70 Fermat fourfold Hodge orbit <code>alpha_70 = (1, 20, 24, 42, 61, 62)</code> and Markman's (2025) split-Weil CM PEL moduli space <code>M_split(Q(zeta_35), 4)</code>, including the mod-2 Stickelberger torsion quotient <code>Z/2Z</code>, 48-dimensional four-curve split-Weil reduction (<code>12 = 6 + 5 + 1</code> real-place partition), rank-24 Serre normal-basis correspondence isomorphism, <code>beta_17</code> Archimedean separator at the sharp <code>3+1=4</code> Massey <code>d_3</code> threshold, unconditional algebraicity on two complementary 24-dimensional loci via 2-dimensional Pontryagin surfaces, <code>1128 -&gt; 72 -&gt; 24</code> Atiyah obstruction collapse, and universal first-order unobstructedness along 100% of the 48-dimensional PEL tangent rays via <code>SU(2,2) ~ Spin^+(4,2)</code> Klein-quadric Plucker duality.</p><p><strong>Generative AI and Formal Verification Disclosure:</strong> Large language model agents (Google DeepMind Antigravity / Gemini, 2026) were utilized during exploratory research for testing counterexamples, drafting symbolic Python 3.9 verification scripts, and encoding Lean 4 structures. All mathematical definitions, theorem statements, proofs, and primary-source bibliographic citations were independently verified for accuracy, and every computational claim is deterministically checked by <code>verify_all.py</code> and <code>lean4/Fermat70SplitWeilCore.lean</code>. No generative AI tool is listed as an author, and the human author assumes full responsibility for the integrity and correctness of the work.</p>"
+}
