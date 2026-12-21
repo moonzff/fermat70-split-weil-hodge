@@ -1,6 +1,6 @@
 {
   "tcml_round": 2,
-  "elapsed_seconds": 0.0008,
+  "elapsed_seconds": 0.0007,
   "pel_moduli_complex_dimension": 48,
   "hilbert_blumenthal_boundary_A0": "J_1^2 x (J_1^v)^2 (dim_C = 48, 8 structured divisors per real place)",
   "all_24_weil_classes_in_Sym2_NS_at_boundary_A0": true,

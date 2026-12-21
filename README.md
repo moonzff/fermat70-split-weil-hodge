@@ -1,9 +1,12 @@
-# Split-Weil Reduction for the Open Degree-70 Fermat Fourfold Hodge Orbit
+# Split-Weil Four-Curve Reduction, Mod-2 Stickelberger Torsion, and Klein–Plücker First-Order Unobstructedness for the Open Degree-70 Fermat Fourfold Hodge Orbit
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468171.svg)](https://doi.org/10.5281/zenodo.25468171)
 
 **Author:** Moonz Li (`Department of Mathematics, Independent Researcher, China`, ORCID: [0009-0000-6174-6349](https://orcid.org/0009-0000-6174-6349))  
+**Permanent Zenodo Archive:** [https://doi.org/10.5281/zenodo.25468171](https://doi.org/10.5281/zenodo.25468171)  
 **License:** MIT (code) / CC BY 4.0 (manuscript)
 
-Companion verification suite, zero-`sorry` Lean 4 kernel module (`lean4/Fermat70SplitWeilCore.lean`), and AMS-LaTeX manuscript (`paper/paper_D1_fermat70_split_weil_hodge.tex`) for:
+Companion verification suite (`verify_all.py`), zero-`sorry` Lean 4.15.0 kernel module (`lean4/Fermat70SplitWeilCore.lean`), and 6-page AMS-LaTeX manuscript (`paper/paper_D1_fermat70_split_weil_hodge.tex` / `.pdf`) for:
 
 > **Split-Weil Four-Curve Reduction, Mod-$2$ Stickelberger Torsion, and Klein–Plücker First-Order Unobstructedness for the Open Degree-$70$ Fermat Fourfold Hodge Orbit**
 
